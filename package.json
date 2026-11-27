@@ -1,0 +1,24 @@
+{
+  "name": "ateliers-m9",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "workspaces": [
+    "server",
+    "client"
+  ],
+  "scripts": {
+    "dev": "concurrently -k -n server,client -c blue,green \"npm run dev -w server\" \"npm run dev -w client\"",
+    "test": "node --test --test-concurrency=1 --test-force-exit --test-reporter=./test/reporter.js test/a-loader.test.js test/b-socketio.test.js test/c-concurrence.test.js",
+    "test:a": "node --test --test-force-exit --test-reporter=./test/reporter.js test/a-loader.test.js",
+    "test:b": "node --test --test-force-exit --test-reporter=./test/reporter.js test/b-socketio.test.js",
+    "test:c": "node --test --test-force-exit --test-reporter=./test/reporter.js test/c-concurrence.test.js",
+    "reset": "node server/src/reset.js"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2",
+    "socket.io-client": "^4.8.4"
+  }
+}

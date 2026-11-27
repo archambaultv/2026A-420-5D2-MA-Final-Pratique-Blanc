@@ -1,0 +1,11 @@
+{
+  // Examen : les outils d'intelligence artificielle sont interdits.
+  // Ne modifiez pas ce fichier.
+  "chat.disableAIFeatures": true,
+  "chat.agent.enabled": false,
+  "chat.commandCenter.enabled": false,
+  "github.copilot.enable": { "*": false },
+  "github.copilot.editor.enableAutoCompletions": false,
+  "github.copilot.nextEditSuggestions.enabled": false,
+  "editor.inlineSuggest.enabled": false
+}

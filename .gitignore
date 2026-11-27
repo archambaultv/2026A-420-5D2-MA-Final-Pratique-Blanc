@@ -1,0 +1,7 @@
+node_modules/
+build/
+.react-router/
+
+# La base SQLite, créée au premier démarrage.
+server/data/*.db
+server/data/*.db-*
